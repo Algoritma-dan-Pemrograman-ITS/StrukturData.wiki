@@ -13,14 +13,14 @@ Dynamic Array biasanya diimplementasikan menggunakan Static Array dengan kapasit
 
 Misalkan, kapasitas awalnya adalah 2 dan sudah diisi dengan dua elemen yakni 6 dan 5. Ketika hendak mengisi lagi elemen 3, dapat dilihat bahwa kapasitas array sudah penuh.
 
-![first image](img/m0-1.png)
+![first image](https://user-images.githubusercontent.com/86661387/218318040-0784d431-f1be-4385-a2fa-a83420bb1164.png)
 
 Jika kapasitas array sudah penuh, maka akan mengalokasikan array baru dengan ukuran 2 kali ukuran awal (pada umumnya faktor pertumbuhannya adalah 2x), kemudian menyalin data dari array lama ke array baru. Array barulah yang akan digunakan. Disini, array terbagi menjadi dua area:
 
 - **_Logical Size_** adalah area array yang dapat diakses.
 - **_Capacity_** adalah ukuran array yang sebenarnya. Area diluar logical size seharusnya tidak dapat diakses.
 
-![second image](img/m0-2.png)
+![second image](https://user-images.githubusercontent.com/86661387/218318224-9bb21af6-fd6b-42db-915f-84fff318b85c.png)
 
 > Catatan : Dynamic Array berbeda dengan array yang dialokasikan secara dinamis.
 
@@ -379,5 +379,3 @@ int main(){
     ```
 
     Selengkapnya mengenai **`std::vector`** dapat dibaca [di sini](https://www.geeksforgeeks.org/vector-in-cpp-stl/) atau pada dokumentasi bahasa C++ [di sini](https://en.cppreference.com/w/cpp/container/vector).
-
-[**Lanjut ke Linked List >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0-(Linked-List))
