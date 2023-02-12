@@ -17,7 +17,7 @@ Sebelum masuk kepada definisi, terdapat istilah yang sering digunakan dalam mend
 
 Contoh ilustrasi sebuah node dalam linked list.
 
-![first image](img/m0-3.png)
+![first image](https://user-images.githubusercontent.com/86661387/218318319-9f65bbe0-89ce-48ed-afd6-2ec588760205.png)
 
 ## Karakteristik**
 
@@ -27,22 +27,22 @@ Linked list merupakan struktur data yang bersifat **dinamis**, yang artinya ukur
 
 Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung secara sekuensial membentuk rangkaian secara berurutan. Misalkan, terdapat list 𝐴 dengan kumpulan data 𝐴 = [2,3,6,11,13].
 
-![ilustrasi satu](img/m0-4.png)
+![ilustrasi satu](https://user-images.githubusercontent.com/86661387/218318324-0c0786be-8131-44f4-b9fd-d69c939e21ba.png)
 
 ## Operasi Dasar
 
 - **isEmpty** - untuk memeriksa apakah list kosong atau tidak.
 - **pushBack** - operasi untuk menambahkan data baru dari belakang list.
 
-    ![ilustrasi dua](img/m0-5.png)
+    ![ilustrasi dua](https://user-images.githubusercontent.com/86661387/218318327-b347cfc4-d08f-4280-81b3-ab7b4aa472e9.png)
 
 - **pushFront** - operasi untuk menambahkan data baru dari depan list.
 
-    ![ilustrasi tiga](img/m0-6.png)
+    ![ilustrasi tiga](https://user-images.githubusercontent.com/86661387/218318335-dc96bd3d-5efa-4c91-8f94-c8f6d70edf72.png)
 
 - **insertAt** - operasi untuk menambahkan data baru pada posisi yang diinginkan.
 
-    ![ilustrasi empat](img/m0-7.png)
+    ![ilustrasi empat](https://user-images.githubusercontent.com/86661387/218318357-2067c0b3-3d51-4d47-8e15-dda00d806265.png)
 
 - **back** - untuk memperoleh data yang berada pada paling belakang.
 
@@ -52,15 +52,15 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
 
 - **popBack** - operasi untuk menghapus data yang berada pada paling belakang.
 
-    ![ilustrasi lima](img/m0-8.png)
+    ![ilustrasi lima](https://user-images.githubusercontent.com/86661387/218318501-1c893e61-3334-4626-b250-c99859d69525.png)
 
 - **popFront** - operasi untuk menghapus data yang berada pada paling depan.
 
-    ![ilustrasi enam](img/m0-9.png)
+    ![ilustrasi enam](https://user-images.githubusercontent.com/86661387/218318538-87d4c2cd-9993-437a-b55b-5107e45ed2db.png)
 
 - **remove(x)** - untuk menghapus data x yang pertama muncul pada list.
 
-    ![ilustrasi tujuh](img/m0-10.png)
+    ![ilustrasi tujuh](https://user-images.githubusercontent.com/86661387/218318521-4420572a-369e-4b07-8ba9-58442369384e.png)
 
 ## Variasi Linked List
 
@@ -68,15 +68,14 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
 
     Node dalam **Singly-Linked List** hanya menyimpan referensi/link kepada node selanjutnya saja. Biasanya referensi ini direpresentasikan oleh variabel **`next`**.
 
-    ![singly linked](img/m0-13.png)
-
+    ![singly linked](https://user-images.githubusercontent.com/86661387/218318400-3152d0a9-e15a-4430-9a94-7d9021b52329.png)
 - ### Doubly-Linked List
 
     Pada **Doubly-Linked List**, setiap node mempunyai dua referensi/link, yakni link yang mengarah ke node selanjutnya dan node sebelumnya. Dua referensi/link ini biasa disebut dengan **`next`** dan **`prev`** (previous).
 
-    ![doubly linked](img/m0-12.png)
+    ![doubly linked](https://user-images.githubusercontent.com/86661387/218318596-2bd5fc3b-b425-4743-b3db-aa863f91a6d5.png)
 
-![first meme](img/memelist.jpg)
+![first meme](https://user-images.githubusercontent.com/86661387/218318615-831adb15-0117-466d-b0fb-1175c32eeed7.jpg)
 
 ## Implementasi ADT: **`SinglyList`**
 
@@ -84,7 +83,7 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
 
 Representasi dan Implementasi yang dijelaskan dalam modul ini adalah **Singly Linked List** yang menyimpan tipe data int. Representasi akan dibawa ke dalam bentuk Abstract Data Type (ADT) yang nantinya akan menjadi tipe data baru bernama SinglyList.
 
-![singly list linked list](img/m0-11.png)
+![singly list linked list](https://user-images.githubusercontent.com/86661387/218318386-f688c7b7-67b7-4321-b6a5-784cbafd513a.png)
 
 Dalam implementasi ini, kompleksitas waktunya adalah :
 
@@ -115,7 +114,8 @@ int main(){
 - ### Representasi Node
 
     Node direprsentasikan oleh **`struct`** bernama `SListNode` yang menyimpan variabel `data` bertipe `int` dan referensi kepada node selanjutnya `next`.
-    ![node](img/m0-13.png)
+
+    ![node](https://user-images.githubusercontent.com/86661387/218318400-3152d0a9-e15a-4430-9a94-7d9021b52329.png)
 
     ```c
     typedef struct snode_t {
