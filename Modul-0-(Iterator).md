@@ -2,7 +2,7 @@
 
 Setelah satu tahun belajar C, sekarang kita akan mempelajari C++.
 
-![C++](img/c++.png)
+![C++](https://user-images.githubusercontent.com/86661387/218318773-2c525b3f-f451-43a7-82ef-312908259148.png)
 
 C++ merupakan bahasa pemrograman yang dikembangkan dari bahasa C.
 
