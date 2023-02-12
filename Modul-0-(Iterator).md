@@ -192,3 +192,22 @@ int main(){
     return 0;
 }
 ```
+
+Apakah ada cara yang lebih singkat untuk iterasi pada seluruh elemen *STL Container*? Tentu saja ada.
+
+```c++
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+    list<int> l{1, 2, 3, 4, 5};
+
+    for(auto it:l){
+        cout << it << endl;
+    }
+    
+    return 0;
+}
+```
+
+(perhatikan bahwa tipe data dari variabel `it` sudah bukan merupakan iterator lagi)
