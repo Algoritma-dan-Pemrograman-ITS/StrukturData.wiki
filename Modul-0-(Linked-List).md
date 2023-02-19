@@ -69,6 +69,7 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
     Node dalam **Singly-Linked List** hanya menyimpan referensi/link kepada node selanjutnya saja. Biasanya referensi ini direpresentasikan oleh variabel **`next`**.
 
     ![singly linked](https://user-images.githubusercontent.com/86661387/218318400-3152d0a9-e15a-4430-9a94-7d9021b52329.png)
+
 - ### Doubly-Linked List
 
     Pada **Doubly-Linked List**, setiap node mempunyai dua referensi/link, yakni link yang mengarah ke node selanjutnya dan node sebelumnya. Dua referensi/link ini biasa disebut dengan **`next`** dan **`prev`** (previous).
@@ -163,9 +164,9 @@ int main(){
 - ### pushBack
 
     Secara umum langkah-langkah untuk melakukan **pushBack** adalah sebagai berikut.
-        - Buat node baru
-        - Jika list kosong, maka sudah jelas bahwa **`head`**-nya adalah node baru tadi.
-        - Jika tidak kosong, telusuri hingga paling belakang, kemudian node paling belakang diarahkan kepada node baru. Penelusuran dilakukan dengan bantuan variabel temporary **`temp`**.
+  - Buat node baru
+  - Jika list kosong, maka sudah jelas bahwa **`head`**-nya adalah node baru tadi.
+  - Jika tidak kosong, telusuri hingga paling belakang, kemudian node paling belakang diarahkan kepada node baru. Penelusuran dilakukan dengan bantuan variabel temporary **`temp`**.
 
     ```c
     void slist_pushBack(SinglyList *list, int value)
@@ -214,9 +215,9 @@ int main(){
 - ### pushFront
 
     Untuk melakukan **pushFront**, langkah-langkahnya adalah sebagai berikut.
-        - Buat node baru.
-        - Jika list kosong, jadikan node baru sebagai **`head`**.
-        - Jika tidak kosong, maka jelas bahwa **`next`** dari node baru adalah **`head`**.
+  - Buat node baru.
+  - Jika list kosong, jadikan node baru sebagai **`head`**.
+  - Jika tidak kosong, maka jelas bahwa **`next`** dari node baru adalah **`head`**.
 
     ```c
     void slist_pushFront(SinglyList *list, int value) 
@@ -231,7 +232,9 @@ int main(){
             list->_head = newNode;
         }
     }
-    ``````c++
+    ```
+
+    ```c++
     #include <iostream>
     #include <list>
 
@@ -255,17 +258,20 @@ int main(){
 
     Operasi **inserAt** mempunyai proses yang cukup rumit. Terdapat beberapa kasus yang harus diperhatikan.
 
-    **Kasus 1: index 0**
-        - Cukup melakukan **pushFront** dan selesai.
+#### **Kasus 1: index 0**
 
-    **Kasus 2: index berada di akhir**
-        - Cukup melakukan **pushBack** dan selesai.
+- Cukup melakukan **pushFront** dan selesai.
 
-    **Kasus 3: index berada di tengah**
-        - Buat node baru.
-        - Dengan bantuan variabel **`temp`**, lakukan penelusuran hingga mencapai posisi node berada pada `index`-1.
-        - Arahkan **`next`** dari node baru menuju node selanjutnya dari node terakhir hasil penelusuran.
-        - Sambungkan node hasil penelusuran menuju node baru.
+#### **Kasus 2: index berada di akhir**
+
+- Cukup melakukan **pushBack** dan selesai.
+
+#### **Kasus 3: index berada di tengah**
+
+- Buat node baru.
+- Dengan bantuan variabel **`temp`**, lakukan penelusuran hingga mencapai posisi node berada pada `index`-1.
+- Arahkan **`next`** dari node baru menuju node selanjutnya dari node terakhir hasil penelusuran.
+- Sambungkan node hasil penelusuran menuju node baru.
 
     ```c
     void slist_insertAt(SinglyList *list, int index, int value)
@@ -399,8 +405,8 @@ int main(){
 - ### getAt
 
     Untuk melakukan operasi **getAt**, caranya cukup mudah, yakni:
-        - Lakukan penelusuran dengan mencatat index penelusurannya.
-        - Ketika sudah mencapai index yang diinginkan, maka return nilai data yang ada pada node tersebut.
+  - Lakukan penelusuran dengan mencatat index penelusurannya.
+  - Ketika sudah mencapai index yang diinginkan, maka return nilai data yang ada pada node tersebut.
 
     ```c
     int slist_getAt(SinglyList *list, int index)
@@ -447,11 +453,11 @@ int main(){
 - ### popBack
 
     Untuk melakukan operasi **popBack**, dapat dilakukan dengan:
-        - Melakukan penelusuran dengan bantuan dua node, yakni **`nextNode`** (node selanjutnya) dan **`currNode`** (node sekarang).
-        - Jika `next` dari **`currNode`** kosong, maka artinya jumlah data hanya satu. Hapus langsung node tersebut.
-        - Lakukan penelusuran hingga akhir.
-        - Saat sampai akhir, hilangkan referensi dari node sekarang (`currNode`).
-        - Hapus node selanjutnya (`nextNode`).
+  - Melakukan penelusuran dengan bantuan dua node, yakni **`nextNode`** (node selanjutnya) dan **`currNode`** (node sekarang).
+  - Jika `next` dari **`currNode`** kosong, maka artinya jumlah data hanya satu. Hapus langsung node tersebut.
+  - Lakukan penelusuran hingga akhir.
+  - Saat sampai akhir, hilangkan referensi dari node sekarang (`currNode`).
+  - Hapus node selanjutnya (`nextNode`).
 
     ```c
     void slist_popBack(SinglyList *list)
@@ -502,9 +508,9 @@ int main(){
 - ### popFront
 
     Operasi **popFront** dapat dilakukan dengan :
-        - Tampung `head` pada variabel `temp` (temporary).
-        - Mengganti **`head`** dengan referensi/next dari `head`.
-        - Menghapus node `temp`.
+  - Tampung `head` pada variabel `temp` (temporary).
+  - Mengganti **`head`** dengan referensi/next dari `head`.
+  - Menghapus node `temp`.
 
     ```c
     void slist_popFront(SinglyList *list)
@@ -544,17 +550,20 @@ int main(){
 
     Untuk operasi **remove(x)**, yakni menghapus data x yang pertama kali ditemukan, dapat dilakukan dengan cara berikut.
 
-    **Kasus 1: data yang dihapus dijumpai di depan**
-        - Cukup melakukan **popFront** dan selesai.
+#### **Kasus 1: data yang dihapus dijumpai di depan**
 
-    **Kasus 2: data yang dihapus dijumpai tidak di depan**
-        - Lakukan penelusuran dengan memeriksa apakah data pada node penelusuran sama dengan data yang hendak dihapus. Pada saat penelusuran, catat node sebelumnya (**`prev`**) dan node sekarang (**`temp`**).
-        - Ketika menemukan datanya, berhenti.
-        - Sambungkan node **`prev`** dengan `next` dari node sekarang.
-        - Hapus node sekarang (`temp`).
+- Cukup melakukan **popFront** dan selesai.
 
-    **Kasus 3: data tidak dijumpai**
-        - Pada saat berhenti melakukan penelusuran, periksa apakah node bernilai **`NULL`**. Jika bernilai `NULL`, maka dapat dipastikan data tidak ditemukan.
+#### **Kasus 2: data yang dihapus dijumpai tidak di depan**
+
+- Lakukan penelusuran dengan memeriksa apakah data pada node penelusuran sama dengan data yang hendak dihapus. Pada saat penelusuran, catat node sebelumnya (**`prev`**) dan node sekarang (**`temp`**).
+- Ketika menemukan datanya, berhenti.
+- Sambungkan node **`prev`** dengan `next` dari node sekarang.
+- Hapus node sekarang (`temp`).
+
+#### **Kasus 3: data tidak dijumpai**
+
+- Pada saat berhenti melakukan penelusuran, periksa apakah node bernilai **`NULL`**. Jika bernilai `NULL`, maka dapat dipastikan data tidak ditemukan.
 
     ```c
     void slist_remove(SinglyList *list, int value)
