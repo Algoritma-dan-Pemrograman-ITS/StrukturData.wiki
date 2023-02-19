@@ -391,4 +391,4 @@ getAt|O(1)
 
     More on **`std::vector`** could be read [here](https://www.geeksforgeeks.org/vector-in-cpp-stl/) or on C++ language documentation [here](https://en.cppreference.com/w/cpp/container/vector).
 
-[**To Linked List >**](https://github.com/Nopalev/StrukdatWiki/wiki/Module-0-(Linked-List))
+[**To Linked List >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-0-(Linked-List))
