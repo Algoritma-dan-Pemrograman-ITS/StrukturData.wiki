@@ -627,3 +627,5 @@ int main(){
     ```
 
 Selengkapnya mengenai **`std::list`** dapat dibaca [di sini](https://www.geeksforgeeks.org/list-cpp-stl/) atau pada dokumentasi bahasa C++ [di sini](https://cplusplus.com/reference/list/list/).
+
+[**Lanjut ke Iterator >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0-(Iterator))
