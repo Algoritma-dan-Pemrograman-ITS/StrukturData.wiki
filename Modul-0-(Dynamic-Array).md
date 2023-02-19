@@ -116,16 +116,18 @@ int main(){
 
     Terdapat dua kasus pada saat melakukan **pushBack**, yakni.
 
-    **Kasus 1: kapasitas array masih cukup**
-        - Cukup dengan memasukkan data pada index selanjutnya.
+#### **Kasus 1: kapasitas array masih cukup**
 
-    **Kasus 2: kapasitas array sudah penuh**
-        - Jika kapasitas array sudah penuh, maka perlu dibuat array baru.
-        - Alokasikan array baru dengan ukuran dua kali dari kapasitas semula.
-        - Salin semua data pada array lama ke array baru.
-        - Referensikan array yang sekarang ke array baru.
-        - Hapus array yang lama.
-        - Masukkan data baru pada index selanjutnya.
+- Cukup dengan memasukkan data pada index selanjutnya.
+
+#### **Kasus 2: kapasitas array sudah penuh**
+
+- Jika kapasitas array sudah penuh, maka perlu dibuat array baru.
+- Alokasikan array baru dengan ukuran dua kali dari kapasitas semula.
+- Salin semua data pada array lama ke array baru.
+- Referensikan array yang sekarang ke array baru.
+- Hapus array yang lama.
+- Masukkan data baru pada index selanjutnya.
 
     ```c
     void dArray_pushBack(DynamicArray *darray, int value)
@@ -379,3 +381,5 @@ int main(){
     ```
 
     Selengkapnya mengenai **`std::vector`** dapat dibaca [di sini](https://www.geeksforgeeks.org/vector-in-cpp-stl/) atau pada dokumentasi bahasa C++ [di sini](https://en.cppreference.com/w/cpp/container/vector).
+
+[**Lanjut ke Linked List >**](https://github.com/Nopalev/StrukdatWiki/wiki/Modul-0-(Linked-List))
