@@ -629,3 +629,5 @@ int main(){
     ```
 
 More on **`std::list`** could be read [here](https://www.geeksforgeeks.org/list-cpp-stl/) or in C++ Language documentation [here](https://cplusplus.com/reference/list/list/).
+
+[**To Iterator >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-0-(Iterator))
