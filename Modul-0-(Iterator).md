@@ -210,4 +210,7 @@ int main(){
 }
 ```
 
-(perhatikan bahwa tipe data dari variabel `it` sudah bukan merupakan iterator lagi)
+(perhatikan bahwa tipe data dari variabel `it` sudah bukan merupakan iterator lagi).
+
+[**Soal Latihan>**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0-(Soal-Latihan))
+
