@@ -132,4 +132,6 @@ int main(){
 }
 ```
 
-(Data type of variable `it` is not an iterator anymore)
+(Data type of variable `it` is not an iterator anymore).
+
+[**Practice >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-0-(Practice))
