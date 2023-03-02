@@ -198,4 +198,4 @@ Implentasi stack dapat dilakukan dengan menggunakan **Singly Linked List** denga
 
 Selengkapnya mengenai **`std::stack`** dapat dibaca [di sini](https://www.geeksforgeeks.org/stack-in-cpp-stl/) atau pada dokumentasi bahasa C++ [di sini](https://cplusplus.com/reference/stack/stack/).
 
-[**Lanjut ke Queue >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturDatai/wiki/-Modul-1-(Queue))
+[**Lanjut ke Queue >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/-Modul-1-(Queue))
