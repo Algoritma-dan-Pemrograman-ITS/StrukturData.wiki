@@ -45,3 +45,5 @@ Hasil printout maka seperti berikut :
 - Inorder : 1 2 3 4 5 6 7
 - Postorder : 1 3 4 2 7 6 5
 - Preorder : 5 2 1 4 3 6 7
+
+[**Lanjut ke Latihan Soal >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-2-(Soal-Latihan))
