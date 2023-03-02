@@ -8,6 +8,8 @@
 
 **Tree** bisa didefinisikan sebagai kumpulan node dengan elemen khusus yang disebut Root dan referensi ke node lain yang disebut dengan Child. Suatu node dari tree bersama dengan seluruh node di bawahnya membentuk sebuah subtree. Subtree dari sebuah tree juga merupakan sebuah tree.
 
+> Binary Search Tree tidak memiliki implementasi STL dalam bahasa C++
+
 ## Terminologi
 
 ![tree-parts](https://user-images.githubusercontent.com/86661387/222440636-2b99c1d7-cc3d-4438-ab78-a98f9a2b96a1.jpg)
