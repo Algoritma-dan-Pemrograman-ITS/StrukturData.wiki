@@ -35,7 +35,6 @@
 
 ### Modul 4: Iterator & Pengenalan Graf
 
-- Iterator Lanjutan
 - Pengenalan Graf
 - Traversal Graf (BFS & DFS)
 
