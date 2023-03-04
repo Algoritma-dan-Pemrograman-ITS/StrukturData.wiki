@@ -185,4 +185,4 @@ The insertion order on a BST will affect the tree's form/shape. For example, if 
 
 ![m2-2](https://user-images.githubusercontent.com/86661387/222437403-bb31a152-14dd-4c97-ba81-c9e19615371e.png)
 
-[**To Traversal >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-2-(Traversal-BST))
+[**To Traversal >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-2-(BST-Traversal))
