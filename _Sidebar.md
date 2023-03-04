@@ -27,13 +27,13 @@
 
 ## **Modul 3**
 
-- Self-Balancing Binary Search Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-3:-Self-Balancing-BST)
-- AVL Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(AVL-Tree)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-3:-AVL-Tree)
+- Self-Balancing Binary Search Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-3-(Self-Balancing-BST))
+- AVL Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(AVL-Tree)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-3-(AVL-Tree))
 
 ## **Modul 4**
 
-- Pengenalan Graf [IDN](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Pengenalan-Graf)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-4-:-Knowing-Graphs)
-- Tranversal Graf [IDN](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Graph-Traversal)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-4-:-Graph-Traversal)
+- Pengenalan Graf [IDN](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Pengenalan-Graf)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-4-(Knowing-Graphs))
+- Tranversal Graf [IDN](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Graph-Traversal)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-4-(Graph-Traversal))
 
 ## **Modul 5**
 
