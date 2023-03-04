@@ -33,7 +33,7 @@
 - Self-Balancing BST
 - AVL Tree
 
-### Modul 4: Iterator & Pengenalan Graf
+### Modul 4: Pengenalan Graf
 
 - Pengenalan Graf
 - Traversal Graf (BFS & DFS)
