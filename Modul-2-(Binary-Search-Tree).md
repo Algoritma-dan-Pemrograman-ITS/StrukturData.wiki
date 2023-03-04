@@ -8,7 +8,7 @@
 
 ![bst-vs-not-bst](https://user-images.githubusercontent.com/86661387/222438928-93d43a66-57d2-44b4-aed9-222fdca6ee5c.jpg)
 
-> Sumber Gambar: [https://cdn.programiz.com/sites/tutorial2program/files/bst-vs-not-bst.jpg]
+> Sumber Gambar: <https://cdn.programiz.com/sites/tutorial2program/files/bst-vs-not-bst.jpg>
 
 ## Implementasi Binary Search Tree
 
@@ -78,7 +78,7 @@ typedef struct bst_t {
 
     ![bst-search](https://user-images.githubusercontent.com/86661387/222438913-0dcd12f1-eb6a-4c21-803d-5f508dca152a.jpg)
 
-    > Sumber Gambar: [https://cdn.programiz.com/sites/tutorial2program/files/bst-search-downward-recursion-step.jpg]
+    > Sumber Gambar: <https://cdn.programiz.com/sites/tutorial2program/files/bst-search-downward-recursion-step.jpg>
 
 - ### Insert
 
@@ -115,7 +115,7 @@ typedef struct bst_t {
 
     ![bst-insert](https://user-images.githubusercontent.com/86661387/222438884-fda92ebd-f72b-4b1e-b38a-549a12b5b668.jpg)
 
-    > Sumber Gambar: [https://cdn.programiz.com/sites/tutorial2program/files/bst-downward-recursion-step.jpg]
+    > Sumber Gambar: <https://cdn.programiz.com/sites/tutorial2program/files/bst-downward-recursion-step.jpg>
 
 - ### Remove
 
