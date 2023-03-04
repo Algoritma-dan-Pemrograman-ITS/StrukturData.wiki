@@ -10,7 +10,7 @@
 
 > source: <https://cdn.programiz.com/sites/tutorial2program/files/bst-vs-not-bst.jpg>
 
-## binary Search Tree Implementation
+## Binary Search Tree Implementation
 
 [**Complete implementation of `Binary Seach Tree` can be seen here**](https://github.com/AlproITS/StrukturData/)
 
