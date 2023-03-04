@@ -8,6 +8,8 @@
 
 **Tree** can be defined as a collection of nodes with a specific element called Root and a reference to another node that is called Child. One node from a tree along with the nodes underneath it form a subtree. A subtree of a tree is caleld a tree.
 
+> C++ STL does not have implementations for Binary Search Tree
+
 ## Terminology
 
 ![tree-parts](https://user-images.githubusercontent.com/86661387/222440636-2b99c1d7-cc3d-4438-ab78-a98f9a2b96a1.jpg)
