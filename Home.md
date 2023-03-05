@@ -32,6 +32,7 @@
 
 - Self-Balancing BST
 - AVL Tree
+- Set dan Map
 
 ### Modul 4: Pengenalan Graf
 
