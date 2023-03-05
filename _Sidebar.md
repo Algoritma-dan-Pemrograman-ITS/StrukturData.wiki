@@ -29,6 +29,7 @@
 
 - Self-Balancing Binary Search Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-3-(Self-Balancing-BST))
 - AVL Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(AVL-Tree)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-3-(AVL-Tree))
+- Set dan Map [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(Set-dan-Map)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-3-(Set-and-Map))
 
 ## **Modul 4**
 
