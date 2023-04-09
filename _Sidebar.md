@@ -34,9 +34,9 @@
 ## **Modul 4**
 
 - Pengenalan Graf [IDN](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Pengenalan-Graf)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-4-(Knowing-Graphs))
-- Tranversal Graf [IDN](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Graph-Traversal)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-4-(Graph-Traversal))
+- Traversal Graf [IDN](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Graph-Traversal)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-4-(Graph-Traversal))
 
 ## **Modul 5**
 
-- Minimum Spanning Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-5-(Minimum-Spanning-Tree))
 - Shortest Path [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-5-(Shortest-Path)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-5-(Shortest-Path))
+- Minimum Spanning Tree [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-5-(Minimum-Spanning-Tree))
