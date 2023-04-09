@@ -66,7 +66,8 @@ void dijkstra(vector<long> &result, long start){
     result[start] = 0;
     pq.push(make_pair(0, start));
     /* 
-    weight dari sebuah edge diletakkan pada element pertama dari pair, sehingga priority queue akan memprioritaskan edge berdasarkan weight dari edge
+    weight dari sebuah edge diletakkan pada element pertama dari pair,
+    sehingga priority queue akan memprioritaskan edge berdasarkan weight dari edge
     */
 
     while(!pq.empty()){
