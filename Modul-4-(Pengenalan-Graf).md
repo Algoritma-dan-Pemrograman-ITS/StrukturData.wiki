@@ -85,7 +85,7 @@ edgeList.push_back(make_pair(make_pair(a,b),c));
 
 Untuk _unweighted_ graf kita dapat mengganti isi dari vector menjadi `pair<int,int>`.
 
-Sebagai contoh, adjacency list untuk graf pada contoh adalah sebagai berikut:  
+Sebagai contoh, edge list untuk graf pada contoh adalah sebagai berikut:  
 
 ```txt
 1, 2
