@@ -41,5 +41,5 @@
 
 ### Modul 5: Aplikasi Graf
 
-- Minimum Spanning Tree
 - Shortest Path
+- Minimum Spanning Tree
