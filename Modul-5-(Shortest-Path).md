@@ -31,6 +31,7 @@ Cari shortest path dari vertex A ke semua vertex lainnya.
 ***
 
 Inisial:
+
 ![inisial](https://user-images.githubusercontent.com/86661387/230757713-1ee56618-e7b8-4953-85f8-a3db0a49ec88.png)
 
 Step 1:
