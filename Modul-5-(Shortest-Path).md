@@ -8,7 +8,7 @@
 
 Algoritma Dijkstra sendiri mempunyai banyak variasi, tapi yang paling umum adalah untuk mencari shortest path dari source vertex ke semua vertex lainnya.
 
-- ### Langkah-langkah
+### Langkah-langkah
 
 1. Set semua jarak vertex dengan infinity (dapat digantikan dengan nilai yang sangat besar atau nilai yang tidak akan terpakai) kecuali jarak dari source yang akan di-set 0.
 
@@ -22,7 +22,7 @@ Algoritma Dijkstra sendiri mempunyai banyak variasi, tapi yang paling umum adala
 
 6. Lakukan langkah ke-3 sampai ke-5 hingga priority queue kosong.
 
-- ### Contoh
+### Contoh
 
 Cari shortest path dari vertex A ke semua vertex lainnya.
 
@@ -54,37 +54,40 @@ Step 5:
 
 ![step 5](https://user-images.githubusercontent.com/86661387/230757732-8273bc3b-5096-4552-8889-de398837613f.png)
 
-- ### Implementasi
+### Implementasi
 
-    ```C++
-        void dijkstra(vector<long> &result, long start){
-            vector<bool> visited(vertex, false);
-            priority_queue <pair<long, long>, 
-                            vector <pair<long, long>>, 
-                            greater <pair<long, long>> > pq;
-            result = vector<long>(vertex, -1);
-            result[start] = 0;
-            pq.push(make_pair(0, start));
+```C++
+void dijkstra(vector<long> &result, long start){
+    vector<bool> visited(vertex, false);
+    priority_queue <pair<long, long>, 
+                    vector <pair<long, long>>, 
+                    greater <pair<long, long>> > pq;
+    result = vector<long>(vertex, -1);
+    result[start] = 0;
+    pq.push(make_pair(0, start));
+    /* 
+    weight dari sebuah edge diletakkan pada element pertama dari pair, sehingga priority queue akan memprioritaskan edge berdasarkan weight dari edge
+    */
 
-            while(!pq.empty()){
-                auto temp = pq.top();
-                pq.pop();
+    while(!pq.empty()){
+        auto temp = pq.top();
+        pq.pop();
 
-                if(visited[temp.second]) continue;
+        if(visited[temp.second]) continue;
 
-                visited[temp.second] = true;
+        visited[temp.second] = true;
 
-                for(auto it:adjList[temp.second]){
-                    long nextVertex = it.first;
-                    long weight = it.second;
+        for(auto it:adjList[temp.second]){
+            long nextVertex = it.first;
+            long weight = it.second;
 
-                    if(temp.first + weight < result[nextVertex] || result[nextVertex] == -1) {
-                        result[nextVertex] = temp.first + weight;
-                        pq.push({result[nextVertex], nextVertex});
-                    }
-                }
+            if(temp.first + weight < result[nextVertex] || result[nextVertex] == -1) {
+                result[nextVertex] = temp.first + weight;
+                pq.push({result[nextVertex], nextVertex});
             }
         }
-    ```
+    }
+}
+```
 
 [**Lanjut ke Minimum Spanning Tree >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree))
