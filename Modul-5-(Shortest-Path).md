@@ -35,18 +35,23 @@ Inisial:
 ![inisial](https://user-images.githubusercontent.com/86661387/230757713-1ee56618-e7b8-4953-85f8-a3db0a49ec88.png)
 
 Step 1:
+
 ![step 1](https://user-images.githubusercontent.com/86661387/230757720-7d8a9165-1e35-4a06-ab24-f809fd4d8874.png)
 
 Step 2:
+
 ![step 2](https://user-images.githubusercontent.com/86661387/230757722-d8deea32-08c8-4d84-bc66-63e637acf9d6.png)
 
 Step 3:
+
 ![step 3](https://user-images.githubusercontent.com/86661387/230757727-d9c8814f-863f-411f-b09b-435d0174cab3.png)
 
 Step 4:
+
 ![step 4](https://user-images.githubusercontent.com/86661387/230757729-7840f943-ec6e-4dc2-b421-b9cbb7870443.png)
 
 Step 5:
+
 ![step 5](https://user-images.githubusercontent.com/86661387/230757732-8273bc3b-5096-4552-8889-de398837613f.png)
 
 - ### Implementasi
