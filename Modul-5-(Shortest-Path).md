@@ -1,8 +1,21 @@
 # Shortest Path
 
-## Shortest Path Problem
+***Shortest Path*** adalah sebuah permasalahan untuk mencari *path* terdekat (memiliki *weight* minimal) antara 2 *vertex* dalam satu graf. Terdapat beberapa algoritma untuk menyelesaikan permasalahan tersebut. Di bawah ini adalah tabel yang berisi algoritma yang digunakan untuk menyelesaikan permasalahan *Single Source Shortest Path*:
 
-**Pada permasalahan graph, Shortest Path Problem merupakan pencarian path dari 2 vertex pada suatu graph yang mempunyai penjumlahan weight yang paling minimum.** Permasalahan ini dapat diselesaikan dengan mudah menggunakan BFS apabila semua edge mempunyai weight 1. Namun, pada permasalahan kali ini, weight dapat bernilai berapapun. Terdapat banyak sekali implementasi untuk penyelesaian Shortest Path Problem, tapi yang akan kita bahas saat ini adalah *Dijkstra’s Algorithm*.
+ **Algoritma**             | **Kompleksitas Waktu**
+---------------------------|-----------------------
+Breadth First Search       | O( $E+V$ )
+Dijkstra (dengan *list*)   | O( $V^2$ )
+Dijkstra (dengan *pqueue*) | O( $(E+V)log V$ )
+Bellman-Ford               | O( $VE$ )
+
+## Kasus: Unweighted Graph
+
+Pada *unweighted graph*, permasalahan shortest path dapat dilakukan menggunakan BFS (*Breadth First Search*) seperti biasa.
+
+## Kasus: Weighted Graph
+
+Karena terdapat *weight* pada tiap-tiap *edge*, menggunakan BFS saja tidak akan mendapatkan hasil yang optimal, dan perlu menggunakan algoritma lain seperti Dijkstra atau Bellman-Ford. Modul ini hanya akan membahas Algoritma Dijkstra.
 
 ## Algoritma Dijkstra
 
@@ -58,16 +71,16 @@ Step 5:
 
 ```C++
 void dijkstra(vector<long> &result, long start){
-    vector<bool> visited(vertex, false);
+    vector<bool> visited(vertexCount, false);
     priority_queue <pair<long, long>, 
                     vector <pair<long, long>>, 
                     greater <pair<long, long>> > pq;
-    result = vector<long>(vertex, -1);
-    result[start] = 0;
+    result = vector<long>(vertexCount, LONG_MAX);
+    
     pq.push(make_pair(0, start));
+    result[start] = 0;
     /* 
-    weight dari sebuah edge diletakkan pada element pertama dari pair,
-    sehingga priority queue akan memprioritaskan edge berdasarkan weight dari edge
+    weight dari sebuah edge diletakkan pada element pertama dari pair, sehingga priority queue akan memprioritaskan edge berdasarkan weight dari edge
     */
 
     while(!pq.empty()){
@@ -78,13 +91,13 @@ void dijkstra(vector<long> &result, long start){
 
         visited[temp.second] = true;
 
-        for(auto it:adjList[temp.second]){
-            long nextVertex = it.first;
-            long weight = it.second;
+        for(auto vertex:adjList[temp.second]){
+            long nextVertex = vertex.first;
+            long weight = vertex.second;
 
-            if(temp.first + weight < result[nextVertex] || result[nextVertex] == -1) {
+            if(temp.first + weight < result[nextVertex]) {
                 result[nextVertex] = temp.first + weight;
-                pq.push({result[nextVertex], nextVertex});
+                pq.push(make_pair(result[nextVertex], nextVertex));
             }
         }
     }
