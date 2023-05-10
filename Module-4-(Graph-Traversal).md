@@ -84,7 +84,7 @@ void bfs(vector<long> &result, long start){
 
 Trivia question: in DFS, we tag the nodes before iterating over the contents of the adjacency list, whereas in BFS, we tag them in iterations. Does the timing of the placement of these marks affect the algorithms? If so, what effect would it have?  
 
-![Graph](img/graph.png)
+![Graph](https://user-images.githubusercontent.com/86661387/230756660-f44e3a38-30bd-4f93-b763-c7647fd2b92d.png)
 
 If we do BFS on the graph from vertex 1, the vertices for each layer are:  
 
