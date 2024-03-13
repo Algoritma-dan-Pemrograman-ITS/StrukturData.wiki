@@ -4,21 +4,18 @@
 
 ## Daftar Modul dan Materi
 
-### Modul 0: Struktur Data, Dynamic Array dan Linked List
+### Modul 1: Struktur Data Linear
 
 - Pengenalan Struktur Data
 - Dynamic Array
 - Linked List
 - Pengenalan Bahasa C++ dan Iterator Dasar
-
-### Modul 1: Struktur Data Linear
-
 - Stack
 - Queue
 - Deque (Double-Ended Queue)
 - Priority Queue (L. List)
 
-### Modul 2: Binary Search Tree
+### Modul 2: Tree
 
 - Pengenalan "Tree"
 - Binary Tree
@@ -27,19 +24,13 @@
   - Inorder
   - Preorder
   - Postorder
-
-### Modul 3: Self Balancing BST: AVL-Tree
-
 - Self-Balancing BST
 - AVL Tree
 - Set dan Map
 
-### Modul 4: Pengenalan Graf
+### Modul 3:Graf
 
 - Pengenalan Graf
 - Traversal Graf (BFS & DFS)
-
-### Modul 5: Aplikasi Graf
-
 - Shortest Path
 - Minimum Spanning Tree
