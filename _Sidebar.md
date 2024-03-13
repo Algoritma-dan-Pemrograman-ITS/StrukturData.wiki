@@ -4,7 +4,7 @@
 
 ## **Modul 1**
 
-- Pengenalan Struktur Data [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-0)
+- Pengenalan Struktur Data [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-1)
 - Dynamic Array [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0-(Dynamic-Array)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-0-(Dynamic-Array))
 - Linked List [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0-(Linked-List)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-0-(Linked-List))
 - Pengenalan Bahasa C++ dan Iterator Dasar [IND](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0-(Iterator)) | [ENG](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Module-0-(Iterator))
