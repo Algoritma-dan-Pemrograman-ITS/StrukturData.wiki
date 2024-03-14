@@ -334,4 +334,4 @@ Tidak jauh berbeda dengan melakukan insert pada AVL dalam melakukan remove pada 
     }
     ```
 
-[**Lanjut ke Set dan Map >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(Set-dan-Map))
+[**Lanjut ke Set dan Map >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-2-(Set-dan-Map))
