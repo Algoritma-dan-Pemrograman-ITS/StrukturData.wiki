@@ -16,4 +16,4 @@ Pada Bahasa C++, terdapat * STL container* **`std::set`** dan **`std::map`** yan
 
 Sementara pada AVL Tree untuk melakukan balancing digunakan perbedaan height antara node kiri dan kanan. Untuk menjaga keseimbangan tingginya maka AVL melakukan rotasi node ketika melakukan insertion dan deletion. Pada Modul ini akan dibahas lebih lanjut mengenai AVL Tree.
 
-[**Lanjut ke AVL Tree >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(AVL-Tree))
+[**Lanjut ke AVL Tree >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-2-(AVL-Tree))
