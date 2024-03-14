@@ -104,4 +104,4 @@ void dijkstra(vector<long> &result, long start){
 }
 ```
 
-[**Lanjut ke Minimum Spanning Tree >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree))
+[**Lanjut ke Minimum Spanning Tree >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(Minimum-Spanning-Tree))
