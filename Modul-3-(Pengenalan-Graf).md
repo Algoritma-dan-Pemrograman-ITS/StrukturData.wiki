@@ -134,4 +134,4 @@ Dalam beberapa kasus, kita tidak memerlukan suatu struktur data khusus untuk men
 
         Graf dengan N vertex ([1..N]) dimana terdapat edge yang menghubungkan $i$ dan $j$ jika $(i+j)$ adalah prima. (Gambar D)  
 
-[**Lanjut ke Traversal Graf >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-4-(Graph-Traversal))
+[**Lanjut ke Traversal Graf >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-3-(Graph-Traversal))
