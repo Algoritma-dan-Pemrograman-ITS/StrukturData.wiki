@@ -382,4 +382,4 @@ int main(){
 
     Selengkapnya mengenai **`std::vector`** dapat dibaca [di sini](https://www.geeksforgeeks.org/vector-in-cpp-stl/) atau pada dokumentasi bahasa C++ [di sini](https://en.cppreference.com/w/cpp/container/vector).
 
-[**Lanjut ke Linked List >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-0-(Linked-List))
+[**Lanjut ke Linked List >**](https://github.com/Algoritma-dan-Pemrograman-ITS/StrukturData/wiki/Modul-1-(Linked-List))
