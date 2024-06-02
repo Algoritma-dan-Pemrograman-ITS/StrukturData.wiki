@@ -48,8 +48,13 @@ long find_parent(vector<long> &parent, long v){
 *union* adalah fungsi untuk menggabungkan 2 *tree* menjadi satu dengan menjadikan *parent* dari sebuah *tree* sebagai *child* pada *tree* satunya.
 
 ```c++
-void union_set(vector<long> &parent, long vertex1, long vertex2){
-    parent[vertex2] = parent[vertex1];
+void union_set(vector<long> &parent, long vertex1, long vertex2)
+{
+    int parent1 = find_parent(parent, vertex1);
+    int parent2 = find_parent(parent, vertex2);
+
+    if (parent1 != parent2)
+        parent[parent2] = parent1;
 }
 ```
 
